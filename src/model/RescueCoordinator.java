@@ -2,10 +2,11 @@ package model;
 
 import exception.InvalidIncidentException;
 
-/** A coordinator who manages incidents and assigns rescue teams. */
+// Represents a coordinator who manages incidents and assigns rescue teams
 public class RescueCoordinator extends Person {
     private final String coordinatorId;
 
+    // Passes common person details to Person and validates the coordinator ID
     public RescueCoordinator(String name, String contactDetails, String coordinatorId)
             throws InvalidIncidentException {
         super(name, contactDetails);

@@ -2,8 +2,9 @@ package model;
 
 import exception.InvalidIncidentException;
 
-/** Mammals can be large and aggressive when injured. */
+// Represents a mammal (higher handling risk)
 public class Mammal extends Animal {
+    // Passes details up to the Animal constructor
     public Mammal(String species, Condition condition) throws InvalidIncidentException {
         super(species, condition);
     }

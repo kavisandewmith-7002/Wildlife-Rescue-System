@@ -2,10 +2,11 @@ package model;
 
 import exception.InvalidIncidentException;
 
-/** Life cycle of an incident: PENDING_ASSIGNMENT -> ASSIGNED -> IN_PROGRESS -> COMPLETED. */
+// Tracks the lifecycle stages of an incident
 public enum IncidentStatus {
     PENDING_ASSIGNMENT, ASSIGNED, IN_PROGRESS, COMPLETED;
 
+    // Converts text (like "in progress") into a valid IncidentStatus enum
     public static IncidentStatus fromString(String text) throws InvalidIncidentException {
         if (text == null) throw new InvalidIncidentException("Status is missing");
         try {

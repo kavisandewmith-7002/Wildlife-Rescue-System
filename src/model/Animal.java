@@ -2,11 +2,12 @@ package model;
 
 import exception.InvalidIncidentException;
 
-/** Abstract parent of all animal types. */
+//Base class for all animals in the system
 public abstract class Animal {
     private final String species;
     private final Condition condition;
 
+    // validates inputs and sets basic animal details
     protected Animal(String species, Condition condition) throws InvalidIncidentException {
         if (species == null || species.isBlank())
             throw new InvalidIncidentException("Species must not be empty");
@@ -19,16 +20,13 @@ public abstract class Animal {
     public String getSpecies() { return species; }
     public Condition getCondition() { return condition; }
 
-    /** "bird", "reptile" or "mammal". */
+    // returns whether bird, reptile or mammal.
     public abstract String getCategory();
 
-    /** Extra danger/handling risk of the animal type (used in the priority score). */
+    // Extra risk score based on the animal type
     public abstract int getRiskFactor();
 
-    /**
-     * Factory method: builds the right subclass from the category text.
-     * Unknown categories throw InvalidIncidentException (invalid animal type).
-     */
+    // Creates the right Animal subclass from a category string
     public static Animal create(String category, String species, Condition condition)
             throws InvalidIncidentException {
         if (category == null || category.isBlank())

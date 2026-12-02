@@ -2,10 +2,11 @@ package model;
 
 import exception.InvalidPriorityException;
 
-/** Priority category derived from the numeric score. */
+// Priority levels based on an incident's urgency score
 public enum PriorityLevel {
     CRITICAL, HIGH, MEDIUM, LOW;
 
+    // Converts a string into a matching PriorityLevel enum, or throws an error if invalid
     public static PriorityLevel fromString(String text) throws InvalidPriorityException {
         if (text == null) throw new InvalidPriorityException("Priority level is missing");
         try {

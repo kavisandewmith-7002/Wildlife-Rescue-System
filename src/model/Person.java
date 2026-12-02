@@ -2,11 +2,12 @@ package model;
 
 import exception.InvalidIncidentException;
 
-/** Abstract parent of all people in the system (abstraction + inheritance). */
+// Base class for all people in the system
 public abstract class Person {
     private final String name;            // private = encapsulation
     private final String contactDetails;
 
+    // Validates and stores basic person details
     protected Person(String name, String contactDetails) throws InvalidIncidentException {
         if (name == null || name.isBlank())
             throw new InvalidIncidentException("Name must not be empty");
@@ -19,7 +20,7 @@ public abstract class Person {
     public String getName() { return name; }
     public String getContactDetails() { return contactDetails; }
 
-    /** Each subclass says what role it plays (polymorphism). */
+    // Returns the person's role in the system
     public abstract String getRole();
 
     @Override

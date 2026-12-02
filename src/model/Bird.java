@@ -2,8 +2,10 @@ package model;
 
 import exception.InvalidIncidentException;
 
-/** Birds are fragile but low risk to handlers. */
+// Represents a bird (low handling risk)
 public class Bird extends Animal {
+
+    // Passes details up to the Animal constructor
     public Bird(String species, Condition condition) throws InvalidIncidentException {
         super(species, condition);
     }
@@ -11,6 +13,7 @@ public class Bird extends Animal {
     @Override
     public String getCategory() { return "bird"; }
 
+    // Birds have a low risk factor of 1
     @Override
     public int getRiskFactor() { return 1; }
 }
