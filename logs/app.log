@@ -1,0 +1,6 @@
+Dec 09, 2026 4:36:17 PM storage.FileManager loadTeams
+INFO: Loaded 4 teams from data\teams.csv
+Dec 09, 2026 4:36:17 PM storage.FileManager loadIncidents
+INFO: Loaded 4 incidents from data\incidents.csv
+Dec 09, 2026 4:36:17 PM service.IncidentManager loadData
+INFO: Data loaded: 4 teams, 4 incidents

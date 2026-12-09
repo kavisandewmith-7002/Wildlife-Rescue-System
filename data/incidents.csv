@@ -1,0 +1,5 @@
+incidentId,reporterName,reporterContact,animalCategory,species,condition,location,animalCount,immediateDanger,requiredEquipment,priorityScore,priorityLevel,status,assignedTeamId
+INC-0001,Nimal,0771234567,bird,Owl,INJURED,Galle Road near bus stand,1,true,net;cage,86,CRITICAL,PENDING_ASSIGNMENT,
+INC-0002,Kamal,0779876543,mammal,Monkey,TRAPPED,"Construction site, Main Street",2,false,rope;harness,54,MEDIUM,PENDING_ASSIGNMENT,
+INC-0003,Sara,0712223334,reptile,Python,DISPLACED,"Garden, Lake View Lane",1,false,snake hook,18,LOW,COMPLETED,T002
+INC-0004,Ruwan,0755556667,bird,Crow,ABANDONED,Temple Park,3,false,,34,LOW,PENDING_ASSIGNMENT,

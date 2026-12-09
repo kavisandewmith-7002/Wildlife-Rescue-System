@@ -1,0 +1,5 @@
+teamId,members,animalCategories,skills,equipment,status,maxIncidents,currentIncidents
+T001,Asha;Ben,bird,first aid;trapped rescue;animal care;relocation,net;cage;ladder,AVAILABLE,2,0
+T002,Chamari;Dev;Esha,reptile;mammal,first aid;animal care;trapped rescue,net;cage;snake hook,AVAILABLE,3,0
+T003,Farid;Gayan,bird;mammal,trapped rescue;relocation;first aid,ladder;rope;harness;net,AVAILABLE,1,0
+T004,Hana,reptile,first aid,cage,UNAVAILABLE,1,0

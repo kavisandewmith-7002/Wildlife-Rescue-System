@@ -1,13 +1,30 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+import exception.RescueException;
+import service.IncidentManager;
+import storage.FileManager;
+import ui.ConsoleApp;
+import util.AppLogger;
+import util.SampleData;
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+
+/** Entry point: loads data (creating demo data on first run) and starts the console UI. */
+public class Main {
+    public static void main(String[] args) {
+        Path dataDir = Paths.get("data");
+        IncidentManager manager = new IncidentManager(dataDir, new FileManager());
+        try {
+            boolean firstRun = !Files.exists(manager.getTeamsFile());
+            manager.loadData();
+            if (firstRun) {
+                SampleData.seed(manager);
+                System.out.println("First run: demo teams and incidents created in the data/ folder.");
+            }
+            new ConsoleApp(manager).run();
+        } catch (RescueException e) {
+            System.out.println("Fatal error: " + e.getMessage());
+            AppLogger.get().severe("Fatal: " + e.getMessage());
+        }
     }
 }
