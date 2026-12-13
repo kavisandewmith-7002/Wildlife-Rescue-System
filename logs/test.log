@@ -1,0 +1,872 @@
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test2730236205267704998\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 86 (CRITICAL) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16486712401085409713\teams.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16486712401085409713\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16486712401085409713\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16486712401085409713\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test4836934314895613313\teams.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test4836934314895613313\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7577321681488321443\teams.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7577321681488321443\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1216044287910244703\teams.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1216044287910244703\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1216044287910244703\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0002 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1216044287910244703\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1216044287910244703\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5758301818157650441\teams.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test11882268524656230370\teams.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17402248088049498096\incidents.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15240969990653426900\teams.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15240969990653426900\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15240969990653426900\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15240969990653426900\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15240969990653426900\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15240969990653426900\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager updateStatus
+INFO: Incident INC-0001 status ASSIGNED -> IN_PROGRESS
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15240969990653426900\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15240969990653426900\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager updateStatus
+INFO: Incident INC-0001 status IN_PROGRESS -> COMPLETED
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1974099146043328819\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17989469078129550095\teams.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17989469078129550095\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 90 (CRITICAL) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17989469078129550095\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17989469078129550095\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:08:16 AM storage.FileManager loadTeams
+INFO: Loaded 1 teams from C:\Users\kavin\AppData\Local\Temp\rescue-test17989469078129550095\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager loadIncidents
+INFO: Loaded 1 incidents from C:\Users\kavin\AppData\Local\Temp\rescue-test17989469078129550095\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager loadData
+INFO: Data loaded: 1 teams, 1 incidents
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17989469078129550095\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0002 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager readRows
+WARNING: File not found, starting empty: C:\Users\kavin\AppData\Local\Temp\rescue-test8093776747798048132\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager loadTeams
+INFO: Loaded 0 teams from C:\Users\kavin\AppData\Local\Temp\rescue-test8093776747798048132\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager readRows
+WARNING: File not found, starting empty: C:\Users\kavin\AppData\Local\Temp\rescue-test8093776747798048132\incidents.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager loadIncidents
+INFO: Loaded 0 incidents from C:\Users\kavin\AppData\Local\Temp\rescue-test8093776747798048132\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager loadData
+INFO: Data loaded: 0 teams, 0 incidents
+Dec 13, 2026 8:08:16 AM storage.FileManager skip
+WARNING: Skipped teams.csv line 3: expected 8 columns but found 1
+Dec 13, 2026 8:08:16 AM storage.FileManager skip
+WARNING: Skipped teams.csv line 4: Invalid team status 'FLYING'
+Dec 13, 2026 8:08:16 AM storage.FileManager skip
+WARNING: Skipped teams.csv line 5: For input string: "x"
+Dec 13, 2026 8:08:16 AM storage.FileManager skip
+WARNING: Skipped teams.csv line 6: duplicate team ID T1
+Dec 13, 2026 8:08:16 AM storage.FileManager loadTeams
+INFO: Loaded 1 teams from C:\Users\kavin\AppData\Local\Temp\rescue-test13602672946154352362\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager skip
+WARNING: Skipped incidents.csv line 3: duplicate incident ID INC-0001
+Dec 13, 2026 8:08:16 AM storage.FileManager skip
+WARNING: Skipped incidents.csv line 4: Invalid animal type 'dragon' (use bird, reptile or mammal)
+Dec 13, 2026 8:08:16 AM storage.FileManager loadIncidents
+INFO: Loaded 1 incidents from C:\Users\kavin\AppData\Local\Temp\rescue-test12813659233170101394\incidents.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager readRows
+SEVERE: Cannot read C:\Users\kavin\AppData\Local\Temp\rescue-test9729714315249595246\teams.csv: C:\Users\kavin\AppData\Local\Temp\rescue-test9729714315249595246\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+SEVERE: Cannot write C:\Users\kavin\AppData\Local\Temp\rescue-test7383407380328438671\blocker\incidents.csv: C:\Users\kavin\AppData\Local\Temp\rescue-test7383407380328438671\blocker
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16214597174430733905\teams.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16214597174430733905\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16214597174430733905\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0002 reported: priority 26 (LOW) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16214597174430733905\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16214597174430733905\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16214597174430733905\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16214597174430733905\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager updateStatus
+INFO: Incident INC-0001 status ASSIGNED -> COMPLETED
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test16214597174430733905\rescue_report.txt
+Dec 13, 2026 8:08:16 AM service.IncidentManager generateReport
+INFO: Report generated: C:\Users\kavin\AppData\Local\Temp\rescue-test16214597174430733905\rescue_report.txt
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0002 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0003 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0004 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0005 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0006 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0007 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0008 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0009 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0010 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0011 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0012 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0013 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0014 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0015 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0016 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0017 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0018 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0019 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0020 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0021 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0022 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0023 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0024 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0025 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0026 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0027 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0028 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0029 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0030 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0031 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0032 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0033 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0034 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0035 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0036 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0037 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0038 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0039 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0040 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0041 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0042 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0043 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0044 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0045 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0046 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0047 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0048 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0049 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7379739721685075156\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0050 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\teams.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0002 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0003 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0004 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0005 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0006 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0007 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0008 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0009 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager reportIncident
+INFO: Incident INC-0010 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0003
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\teams.csv
+Dec 13, 2026 8:08:16 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test17415241636834957122\incidents.csv
+Dec 13, 2026 8:08:16 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0002
+Dec 13, 2026 8:11:39 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test7295779460901804355\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 86 (CRITICAL) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test13020129223115237035\teams.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test13020129223115237035\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test13020129223115237035\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test13020129223115237035\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test6769077131466687819\teams.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test6769077131466687819\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test9272987002473606768\teams.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test9272987002473606768\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15710465411254969561\teams.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15710465411254969561\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15710465411254969561\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0002 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15710465411254969561\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15710465411254969561\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test471142148668974035\teams.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test4321944791406083349\teams.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test6500904282849429558\incidents.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test934758744897191153\teams.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test934758744897191153\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test934758744897191153\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test934758744897191153\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test934758744897191153\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test934758744897191153\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager updateStatus
+INFO: Incident INC-0001 status ASSIGNED -> IN_PROGRESS
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test934758744897191153\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test934758744897191153\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager updateStatus
+INFO: Incident INC-0001 status IN_PROGRESS -> COMPLETED
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test6126870411146749907\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test13705442948733730580\teams.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test13705442948733730580\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 90 (CRITICAL) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test13705442948733730580\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test13705442948733730580\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:11:40 AM storage.FileManager loadTeams
+INFO: Loaded 1 teams from C:\Users\kavin\AppData\Local\Temp\rescue-test13705442948733730580\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager loadIncidents
+INFO: Loaded 1 incidents from C:\Users\kavin\AppData\Local\Temp\rescue-test13705442948733730580\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager loadData
+INFO: Data loaded: 1 teams, 1 incidents
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test13705442948733730580\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0002 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager readRows
+WARNING: File not found, starting empty: C:\Users\kavin\AppData\Local\Temp\rescue-test9779523592881830144\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager loadTeams
+INFO: Loaded 0 teams from C:\Users\kavin\AppData\Local\Temp\rescue-test9779523592881830144\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager readRows
+WARNING: File not found, starting empty: C:\Users\kavin\AppData\Local\Temp\rescue-test9779523592881830144\incidents.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager loadIncidents
+INFO: Loaded 0 incidents from C:\Users\kavin\AppData\Local\Temp\rescue-test9779523592881830144\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager loadData
+INFO: Data loaded: 0 teams, 0 incidents
+Dec 13, 2026 8:11:40 AM storage.FileManager skip
+WARNING: Skipped teams.csv line 3: expected 8 columns but found 1
+Dec 13, 2026 8:11:40 AM storage.FileManager skip
+WARNING: Skipped teams.csv line 4: Invalid team status 'FLYING'
+Dec 13, 2026 8:11:40 AM storage.FileManager skip
+WARNING: Skipped teams.csv line 5: For input string: "x"
+Dec 13, 2026 8:11:40 AM storage.FileManager skip
+WARNING: Skipped teams.csv line 6: duplicate team ID T1
+Dec 13, 2026 8:11:40 AM storage.FileManager loadTeams
+INFO: Loaded 1 teams from C:\Users\kavin\AppData\Local\Temp\rescue-test14312288692429608378\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager skip
+WARNING: Skipped incidents.csv line 3: duplicate incident ID INC-0001
+Dec 13, 2026 8:11:40 AM storage.FileManager skip
+WARNING: Skipped incidents.csv line 4: Invalid animal type 'dragon' (use bird, reptile or mammal)
+Dec 13, 2026 8:11:40 AM storage.FileManager loadIncidents
+INFO: Loaded 1 incidents from C:\Users\kavin\AppData\Local\Temp\rescue-test1859113071450512948\incidents.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager readRows
+SEVERE: Cannot read C:\Users\kavin\AppData\Local\Temp\rescue-test68642581784789630\teams.csv: C:\Users\kavin\AppData\Local\Temp\rescue-test68642581784789630\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+SEVERE: Cannot write C:\Users\kavin\AppData\Local\Temp\rescue-test4581554877342327376\blocker\incidents.csv: C:\Users\kavin\AppData\Local\Temp\rescue-test4581554877342327376\blocker
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15813641208913394011\teams.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15813641208913394011\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15813641208913394011\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0002 reported: priority 26 (LOW) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15813641208913394011\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15813641208913394011\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15813641208913394011\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15813641208913394011\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager updateStatus
+INFO: Incident INC-0001 status ASSIGNED -> COMPLETED
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test15813641208913394011\rescue_report.txt
+Dec 13, 2026 8:11:40 AM service.IncidentManager generateReport
+INFO: Report generated: C:\Users\kavin\AppData\Local\Temp\rescue-test15813641208913394011\rescue_report.txt
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0002 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0004 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0003 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0005 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0006 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0007 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0008 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0009 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0010 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0011 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0012 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0013 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0014 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0015 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0016 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0017 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0018 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0019 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0020 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0021 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0022 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0023 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0024 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0025 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0026 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0027 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0028 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0029 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0030 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0031 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0032 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0033 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0034 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0035 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0036 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0037 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0038 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0039 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0040 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0041 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0042 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0043 reported: priority 46 (MEDIUM) by thread pool-1-thread-3
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0044 reported: priority 46 (MEDIUM) by thread pool-1-thread-4
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0045 reported: priority 46 (MEDIUM) by thread pool-1-thread-7
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0046 reported: priority 46 (MEDIUM) by thread pool-1-thread-6
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0047 reported: priority 46 (MEDIUM) by thread pool-1-thread-5
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0048 reported: priority 46 (MEDIUM) by thread pool-1-thread-8
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0049 reported: priority 46 (MEDIUM) by thread pool-1-thread-2
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test5446829405223257664\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0050 reported: priority 46 (MEDIUM) by thread pool-1-thread-1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\teams.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager registerTeam
+INFO: Team registered: T1
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0001 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0002 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0003 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0004 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0005 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0006 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0007 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0008 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0009 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager reportIncident
+INFO: Incident INC-0010 reported: priority 46 (MEDIUM) by thread main
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0001
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0002
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\teams.csv
+Dec 13, 2026 8:11:40 AM storage.FileManager writeLines
+FINE: Wrote C:\Users\kavin\AppData\Local\Temp\rescue-test1675071272264855099\incidents.csv
+Dec 13, 2026 8:11:40 AM service.IncidentManager assignTeam
+INFO: Team T1 assigned to INC-0003

@@ -1,0 +1,37 @@
+PASS  T01  Injured bird, danger, 1 animal, road -> CRITICAL
+PASS  T02  Displaced bird, no danger, quiet place -> LOW
+PASS  T03  Score is capped at 100
+PASS  T04  Level boundaries 80/60/35
+PASS  T05  Invalid priority score rejected
+PASS  T06  Null incident rejected by calculator
+PASS  T07  Invalid animal type rejected
+PASS  T08  Missing location rejected
+PASS  T09  Zero animals rejected
+PASS  T10  Invalid condition rejected
+PASS  T11  Team with no members rejected
+PASS  T12  Team with max 0 rejected
+PASS  T13  Polymorphism: roles and risk differ
+PASS  T14  Matcher keeps only suitable teams
+PASS  T15  Matcher ranks by spare capacity
+PASS  T16  No suitable team -> empty list (stays pending)
+PASS  T17  Report incident gets unique ID, priority, pending status
+PASS  T18  Assign team works and updates workload
+PASS  T19  Assigning an unavailable team fails
+PASS  T20  Assigning a team without required equipment fails
+PASS  T21  Team at max workload becomes ASSIGNED and cannot take more
+PASS  T22  Unknown incident / team IDs rejected
+PASS  T23  Duplicate team ID rejected
+PASS  T24  Duplicate incident ID rejected
+PASS  T25  Status flow: assigned -> in progress -> completed frees the team
+PASS  T26  Invalid status jump (pending -> completed) rejected
+PASS  T27  CSV round trip keeps all data (including commas and quotes)
+PASS  T28  Missing files -> empty system, no crash
+PASS  T29  Invalid CSV rows are skipped, valid rows still load
+PASS  T30  Duplicate incident IDs in CSV: second row skipped
+PASS  T31  Unreadable file (a directory) -> DataFileException
+PASS  T32  Write failure -> DataFileException and rollback
+PASS  T33  Report lists completed and pending incidents and writes a file
+PASS  T34  50 concurrent reports -> 50 unique IDs, none lost
+PASS  T35  Concurrent assignment never exceeds team workload
+
+35 passed, 0 failed (total 35)
